@@ -1,0 +1,22 @@
+{
+  "files": {
+    "main.css": "/nizan-makeovers/static/css/main.ff3277d8.css",
+    "main.js": "/nizan-makeovers/static/js/main.6a6c6df4.js",
+    "static/js/453.66c4711e.chunk.js": "/nizan-makeovers/static/js/453.66c4711e.chunk.js",
+    "static/media/bride2.jpeg": "/nizan-makeovers/static/media/bride2.611a873261e8e31eb1ae.jpeg",
+    "static/media/bride5.jpeg": "/nizan-makeovers/static/media/bride5.61427bc92bdddfcbc311.jpeg",
+    "static/media/bride4.jpeg": "/nizan-makeovers/static/media/bride4.b713c1fc45ad1a988e7f.jpeg",
+    "static/media/bride1.jpeg": "/nizan-makeovers/static/media/bride1.6073464ab6fabe58d779.jpeg",
+    "static/media/bride3.jpeg": "/nizan-makeovers/static/media/bride3.2d1104257f28384bdb98.jpeg",
+    "static/media/bride6.jpeg": "/nizan-makeovers/static/media/bride6.9c68c8920bccdb70912a.jpeg",
+    "static/media/feeniya.jpeg": "/nizan-makeovers/static/media/feeniya.adba9b86f0a68f64238c.jpeg",
+    "index.html": "/nizan-makeovers/index.html",
+    "main.ff3277d8.css.map": "/nizan-makeovers/static/css/main.ff3277d8.css.map",
+    "main.6a6c6df4.js.map": "/nizan-makeovers/static/js/main.6a6c6df4.js.map",
+    "453.66c4711e.chunk.js.map": "/nizan-makeovers/static/js/453.66c4711e.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ff3277d8.css",
+    "static/js/main.6a6c6df4.js"
+  ]
+}
