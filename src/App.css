@@ -36,3 +36,124 @@
     transform: rotate(360deg);
   }
 }
+html, body {
+  overflow-x: hidden;
+  scroll-behavior: smooth; /* Keeps navigation link scrolling smooth */
+}
+/* Gives you exactly 2 pages worth of scroll depth to complete the animation */
+.festival-container {
+  position: relative;
+  height: 200vh;
+  background: #0a0a0a;
+}
+
+/* Locks onto the screen while you scroll through the 200vh track */
+.festival-sticky {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  width: 100%;
+  overflow: hidden;
+  padding: 0 8%;
+}
+
+/* Hero text layout (Fixed to Left Side) */
+.hero-page-intro {
+  position: absolute;
+  top: 30%;
+  left: 8%;
+  max-width: 400px;
+  color: #fff;
+  z-index: 5; /* Keeps text layered safely on top */
+}
+.hero-page-intro .subtitle {
+  color: #c9a84c;
+  letter-spacing: 4px;
+  font-size: 0.8rem;
+}
+.hero-page-intro h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 3.8rem;
+  margin: 0.5rem 0;
+}
+.hero-page-intro .description {
+  color: #aaa;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+.hero-page-intro .scroll-hint {
+  color: #555;
+  font-size: 0.8rem;
+  margin-top: 1.5rem;
+}
+
+/* Image starting box (Fixed to Right Side) */
+.product-travel-track {
+  position: absolute;
+  top: 15%;
+  right: 8%;
+  width: 380px;
+  height: 480px;
+  z-index: 4;
+}
+.traveling-product-card {
+  width: 100%;
+  height: 100%;
+  box-shadow: 0 30px 60px rgba(0,0,0,0.7);
+  border-radius: 6px;
+  overflow: hidden;
+  position: relative;
+}
+.traveling-product-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.product-badge {
+  position: absolute;
+  bottom: 1.2rem;
+  left: 1.2rem;
+  background: #c9a84c;
+  color: #000;
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  padding: 0.4rem 1rem;
+}
+
+/* About page text (Fixed to the Left Side, waiting below) */
+.about-page-reveal {
+  position: absolute;
+  top: 30%;
+  left: 8%;
+  max-width: 450px;
+  color: #fff;
+  z-index: 5;
+}
+.gold-tag {
+  color: #c9a84c;
+  font-size: 0.75rem;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+.about-page-reveal h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.8rem;
+  margin: 0.5rem 0 1rem;
+}
+.about-page-reveal p {
+  color: #ccc;
+  line-height: 1.8;
+  font-size: 0.95rem;
+  margin-bottom: 1.5rem;
+}
+.explore-btn {
+  background: transparent;
+  border: 1px solid #c9a84c;
+  color: #c9a84c;
+  padding: 0.7rem 1.8rem;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  letter-spacing: 2px;
+  cursor: pointer;
+}
